@@ -1,0 +1,2284 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Un diciembre contigo</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body>
+    <!-- PORTADA PRINCIPAL -->
+    <section id="portada">
+      <div class="estrellas-portada">✦　✧　⋆　✦　˚　✧</div>
+      <div class="luna-portada">☾</div>
+
+      <p class="subtitulo-portada">UN PEQUEÑO REGALO HECHO CON CARIÑO</p>
+
+      <h1 class="titulo-portada">Un diciembre contigo</h1>
+
+      <p class="frase-portada">
+        24 días, 24 pequeñas sorpresas y un detalle especial para ti.
+      </p>
+
+      <button id="entrarRegalo">Descubrir mi regalo ♡</button>
+
+      <div class="decoracion-portada">✧　♡　✧</div>
+    </section>
+
+    <!-- CARTA DE BIENVENIDA -->
+    <section id="bienvenida" class="oculto">
+      <div class="sobre-bienvenida">
+        <div class="adorno-superior">✧ ───── ♡ ───── ✧</div>
+
+        <p class="etiqueta-carta">UNA INVITACIÓN ESPECIAL</p>
+
+        <h1 class="titulo-carta">Para ti...</h1>
+
+        <div class="separador-carta">❦</div>
+
+        <p class="texto-carta">
+          Antes de comenzar, quisiera preguntarte algo...
+        </p>
+
+        <p class="texto-carta">
+          Quizá te sorprenda un poco encontrar algo así, y tal vez te preguntes
+          por qué decidí hacer esto. La verdad es que quería regalarte algo
+          diferente, algo que no pudiera simplemente comprar en una tienda.
+        </p>
+
+        <p class="texto-carta">
+          Sé que no es un regalo físico, ni algo demasiado grande, pero tiene
+          algo que para mí lo hace especial: lo hice con mis propias manos, con
+          tiempo, esfuerzo, ilusión y aprendiendo poco a poco algo que apenas
+          estoy comenzando a descubrir, la programación.
+        </p>
+
+        <p class="texto-carta">
+          Cada pequeño detalle que encontrarás aquí fue pensado con cariño.
+          Quería crear un lugar donde pudieras descubrir pequeñas sorpresas,
+          recuerdos, palabras y algunas cosas que quizá nunca te había dicho de
+          esta manera.
+        </p>
+
+        <p class="texto-carta">
+          No sé si será el regalo más bonito que hayas recibido, pero sí puedo
+          decirte que detrás de cada línea de código hay un poquito de mi
+          tiempo, de mi creatividad y de las ganas de hacerte sonreír, aunque
+          sea por unos minutos.
+        </p>
+
+        <p class="pregunta-carta">
+          Así que, antes de descubrir lo que hay detrás de estas pequeñas
+          puertas, quisiera preguntarte algo...
+        </p>
+
+        <p class="pregunta-carta">
+          ¿Te gustaría recibir este pequeño regalo que preparé para ti?
+        </p>
+
+        <div class="botones-carta">
+          <button id="botonSi">Sí, quiero verlo ♡</button>
+          <button id="botonNo">Ahora no</button>
+        </div>
+
+        <div class="adorno-inferior">Con cariño, para ti ✧</div>
+      </div>
+    </section>
+
+    <!-- MENSAJE SI ELIGE AHORA NO -->
+    <section id="mensajeNo" class="oculto">
+      <h1>No te preocupes ♡</h1>
+
+      <p>
+        Puedes volver cuando quieras. Gracias por tomarte un momento para
+        leerme.
+      </p>
+
+      <button id="volver">Volver</button>
+    </section>
+
+    <!-- ANIMACIÓN DEL REGALO -->
+    <section id="animacionRegalo" class="oculto">
+      <div class="corazones">♡ ✨ ♡</div>
+
+      <div class="regalo" id="regalo">
+        <div class="lazo">
+          <div class="lazo-izquierdo"></div>
+          <div class="lazo-derecho"></div>
+        </div>
+
+        <div class="tapa-regalo">
+          <div class="cinta-tapa"></div>
+        </div>
+
+        <div class="caja-regalo">
+          <div class="cinta-vertical"></div>
+          <div class="cinta-horizontal"></div>
+          <div class="sello-regalo">✦</div>
+        </div>
+
+        <div class="brillos-regalo">✧　✦　˚　✧</div>
+      </div>
+
+      <h1>¡Tengo algo especial para ti!</h1>
+
+      <p>Preparé cada detalle con mucho cariño.</p>
+    </section>
+
+    <!-- CALENDARIO DE ADVIENTO -->
+    <section id="pantallaCalendario" class="oculto">
+      <div class="luces">✨ ⭐ ✨ ⭐ ✨ ⭐ ✨</div>
+
+      <h1>Un diciembre contigo</h1>
+
+      <p>24 días, 24 pequeñas sorpresas para ti.</p>
+
+      <div class="decoracion">❄️ ✨ ❄️</div>
+
+      <main id="calendario"></main>
+    </section>
+
+    <!-- VENTANA DE CADA DIA -->
+    <div id="ventanaDia" class="ventana-dia oculto">
+      <div class="contenido-ventana">
+        <button id="cerrarVentana" class="cerrar-ventana">✕</button>
+
+        <button id="volverCalendario" class="boton-volver-calendario">
+          ← Volver al calendario
+        </button>
+
+        <div class="adorno-ventana">✧ ♡ ✧</div>
+
+        <h2 id="tituloDia">Un pequeño detalle para ti</h2>
+
+        <div class="separador-ventana">❦</div>
+
+        <p id="mensajeDia">Aquí aparecerá una sorpresa especial.</p>
+
+        <!-- EXPERIENCIA DEL DIA 1: ESPEJO -->
+        <div id="espejoDia1" class="oculto">
+          <p class="frase-espejo">Hay algo que quisiera que vieras...</p>
+
+          <div id="espejoMagico">
+            <div class="reflejo-espejo">
+              ✧
+              <span>♡</span>
+              ✧
+            </div>
+          </div>
+
+          <button id="descubrirEspejo">Mirar el espejo ♡</button>
+
+          <p id="mensajeEspejo" class="oculto">
+            Si este espejo pudiera mostrarte lo que yo veo, descubrirías una
+            sonrisa capaz de iluminar hasta los momentos más sencillos. Nunca
+            olvides lo especial que es esa sonrisa tuya. ♡
+          </p>
+        </div>
+
+        <!-- EXPERIENCIA DEL DIA 2: CONSTELACION DE VIRGO -->
+        <div id="constelacionDia2" class="oculto">
+          <h2>Una constelación llamada Virgo ♍</h2>
+
+          <p class="introduccion-virgo">
+            Toca cada estrella y descubre los pequeños mensajes que escondí en
+            esta constelación.
+          </p>
+
+          <div class="constelacion-virgo">
+            <svg
+              class="lineas-virgo"
+              viewBox="0 0 100 100"
+              preserveAspectRatio="none"
+            >
+              <line x1="20" y1="20" x2="34" y2="43" />
+              <line x1="34" y1="43" x2="49" y2="35" />
+              <line x1="49" y1="35" x2="62" y2="15" />
+              <line x1="62" y1="15" x2="73" y2="8" />
+              <line x1="49" y1="35" x2="82" y2="42" />
+              <line x1="34" y1="43" x2="64" y2="65" />
+              <line x1="64" y1="65" x2="49" y2="82" />
+              <line x1="34" y1="43" x2="28" y2="70" />
+            </svg>
+
+            <button
+              class="estrella-secreta estrella-1"
+              data-estrella="0"
+              aria-label="Estrella 1"
+            >
+              ✦
+            </button>
+            <button
+              class="estrella-secreta estrella-2"
+              data-estrella="1"
+              aria-label="Estrella 2"
+            >
+              ✦
+            </button>
+            <button
+              class="estrella-secreta estrella-3"
+              data-estrella="2"
+              aria-label="Estrella 3"
+            >
+              ✦
+            </button>
+            <button
+              class="estrella-secreta estrella-4"
+              data-estrella="3"
+              aria-label="Estrella 4"
+            >
+              ✦
+            </button>
+            <button
+              class="estrella-secreta estrella-5"
+              data-estrella="4"
+              aria-label="Estrella 5"
+            >
+              ✦
+            </button>
+            <button
+              class="estrella-secreta estrella-6"
+              data-estrella="5"
+              aria-label="Estrella 6"
+            >
+              ✦
+            </button>
+            <button
+              class="estrella-secreta estrella-7"
+              data-estrella="6"
+              aria-label="Estrella 7"
+            >
+              ✦
+            </button>
+            <button
+              class="estrella-secreta estrella-8"
+              data-estrella="7"
+              aria-label="Estrella 8"
+            >
+              ✦
+            </button>
+            <button
+              class="estrella-secreta estrella-9"
+              data-estrella="8"
+              aria-label="Estrella 9"
+            >
+              ✦
+            </button>
+          </div>
+
+          <p id="progresoEstrellas" class="progreso-estrellas">
+            0 de 9 estrellas descubiertas
+          </p>
+
+          <div id="mensajeEstrella" class="mensaje-estrella">
+            Toca una estrella para descubrir su mensaje ♡
+          </div>
+
+          <div id="finalConstelacion" class="oculto">
+            <h3>Dos Virgo bajo el mismo cielo ♍</h3>
+            <p>
+              Entre tantas estrellas en el universo, me pareció bonito dedicarte
+              una constelación. Esta pequeña lleva algo de ti y algo de
+              nosotros. ♡
+            </p>
+          </div>
+        </div>
+
+        <!-- EXPERIENCIA DEL DIA 3: TUS OJOS -->
+        <div id="experienciaDia3" class="oculto">
+          <h2 class="titulo-universo">Tus ojos, mi pequeño universo ✧</h2>
+
+          <p class="introduccion-universo">
+            Dicen que el universo está lleno de estrellas, pero hoy quiero que
+            descubras dos muy especiales...
+          </p>
+
+          <div class="cielo-ojos">
+            <div class="brillos-universo">✧　⋆　˚　✦　⋆　✧</div>
+
+            <svg
+              class="lineas-ojos"
+              viewBox="0 0 300 160"
+              preserveAspectRatio="none"
+            >
+              <line x1="75" y1="80" x2="225" y2="80" />
+            </svg>
+
+            <button
+              class="estrella-ojo"
+              data-ojo="0"
+              aria-label="Descubrir primer ojo"
+            >
+              <span class="estrella-icon">✦</span>
+              <span class="ojo-ilustrado oculto">
+                <span class="ojo-forma">
+                  <span class="iris-ojo">
+                    <span class="pupila-ojo"></span>
+                    <span class="brillo-ojo"></span>
+                  </span>
+                </span>
+              </span>
+            </button>
+
+            <button
+              class="estrella-ojo"
+              data-ojo="1"
+              aria-label="Descubrir segundo ojo"
+            >
+              <span class="estrella-icon">✦</span>
+              <span class="ojo-ilustrado oculto">
+                <span class="ojo-forma">
+                  <span class="iris-ojo">
+                    <span class="pupila-ojo"></span>
+                    <span class="brillo-ojo"></span>
+                  </span>
+                </span>
+              </span>
+            </button>
+
+            <div class="brillos-universo brillos-inferiores">✦　˚　✧　⋆　✦</div>
+          </div>
+
+          <p id="instruccionOjos" class="instruccion-ojos">
+            Toca cada estrella y descubre lo que esconde ♡
+          </p>
+
+          <div id="mensajeOjo" class="mensaje-ojo">
+            Dos pequeñas luces esperan ser descubiertas...
+          </div>
+
+          <div id="finalOjos" class="final-ojos oculto">
+            <h3>Un universo en tu mirada ♡</h3>
+            <p>
+              Quizás para el universo sean solo dos ojos más, pero para mí
+              tienen una luz que no se encuentra en ninguna otra estrella.
+            </p>
+            <p>
+              Entre tantos rincones del cielo, quise crear uno pequeñito
+              inspirado en ti. Porque hay miradas que tienen una magia difícil
+              de explicar. 🤎
+            </p>
+          </div>
+        </div>
+
+        <!-- EXPERIENCIA DEL DIA 4: JARDIN DE TULIPANES -->
+        <div id="experienciaDia4" class="oculto">
+          <h2 class="titulo-jardin">Tu encanto ♡</h2>
+
+          <p class="introduccion-jardin">
+            Hay pequeños detalles que hacen especial a una persona. Hoy quiero
+            regalarte un pequeño jardín inspirado en ti...
+          </p>
+
+          <div class="jardin-tulipanes">
+            <div class="particulas-jardin">✧　˚　✦　⋆　✧　˚　✦</div>
+
+            <button
+              class="tulipan"
+              data-flor="0"
+              aria-label="Descubrir primer tulipán"
+            >
+              <span class="flor-tulipan">
+                <span class="petalo petalo-izquierdo"></span>
+                <span class="petalo petalo-central"></span>
+                <span class="petalo petalo-derecho"></span>
+              </span>
+              <span class="tallo-tulipan">
+                <span class="hoja hoja-izquierda"></span>
+                <span class="hoja hoja-derecha"></span>
+              </span>
+              <span class="brillo-flor">✧</span>
+            </button>
+
+            <button
+              class="tulipan tulipan-central"
+              data-flor="1"
+              aria-label="Descubrir segundo tulipán"
+            >
+              <span class="flor-tulipan">
+                <span class="petalo petalo-izquierdo"></span>
+                <span class="petalo petalo-central"></span>
+                <span class="petalo petalo-derecho"></span>
+              </span>
+              <span class="tallo-tulipan">
+                <span class="hoja hoja-izquierda"></span>
+                <span class="hoja hoja-derecha"></span>
+              </span>
+              <span class="brillo-flor">✧</span>
+            </button>
+
+            <button
+              class="tulipan tulipan-derecho"
+              data-flor="2"
+              aria-label="Descubrir tercer tulipán"
+            >
+              <span class="flor-tulipan">
+                <span class="petalo petalo-izquierdo"></span>
+                <span class="petalo petalo-central"></span>
+                <span class="petalo petalo-derecho"></span>
+              </span>
+              <span class="tallo-tulipan">
+                <span class="hoja hoja-izquierda"></span>
+                <span class="hoja hoja-derecha"></span>
+              </span>
+              <span class="brillo-flor">✧</span>
+            </button>
+          </div>
+
+          <p id="instruccionJardin" class="instruccion-jardin">
+            Toca cada tulipán y descubre el pequeño mensaje que guarda ♡
+          </p>
+
+          <div id="mensajeFlor" class="mensaje-flor">
+            Tres pequeñas flores tienen algo que contarte...
+          </div>
+
+          <div id="finalJardin" class="final-jardin oculto">
+            <h3>Un jardín llamado tú ♡</h3>
+            <p>
+              A veces, lo más bonito de alguien no está en lo que intenta
+              demostrar, sino en esos pequeños detalles que simplemente lo hacen
+              ser quien es.
+            </p>
+            <p>
+              Y tú tienes muchos de esos detalles que merecen ser apreciados. ♡
+            </p>
+          </div>
+        </div>
+
+        <!-- EXPERIENCIA DEL DIA 5: LOS TRES SOBRES VICTORIANOS -->
+        <div id="experienciaDia5" class="oculto">
+          <h2 class="titulo-acusacion">Se te acusa de... ♡</h2>
+
+          <p class="introduccion-acusacion">
+            Ha llegado una correspondencia bastante peculiar. Tres sobres
+            contienen pruebas de ciertos delitos relacionados con el encanto. Se
+            recomienda abrirlos con precaución...
+          </p>
+
+          <!-- LOS TRES SOBRES -->
+          <div class="sobres-magicos">
+            <button
+              class="sobre-magico"
+              data-sobre="0"
+              aria-label="Abrir primer sobre"
+            >
+              <span class="sobre-numero">I</span>
+              <span class="sobre-solapa"></span>
+              <span class="sobre-cuerpo"></span>
+              <span class="sobre-sello">♡</span>
+              <span class="sobre-etiqueta">Primera acusación</span>
+              <span class="sobre-destellos">✧</span>
+            </button>
+
+            <button
+              class="sobre-magico"
+              data-sobre="1"
+              aria-label="Abrir segundo sobre"
+            >
+              <span class="sobre-numero">II</span>
+              <span class="sobre-solapa"></span>
+              <span class="sobre-cuerpo"></span>
+              <span class="sobre-sello">❦</span>
+              <span class="sobre-etiqueta">Segunda acusación</span>
+              <span class="sobre-destellos">✧</span>
+            </button>
+
+            <button
+              class="sobre-magico"
+              data-sobre="2"
+              aria-label="Abrir tercer sobre"
+            >
+              <span class="sobre-numero">III</span>
+              <span class="sobre-solapa"></span>
+              <span class="sobre-cuerpo"></span>
+              <span class="sobre-sello">✦</span>
+              <span class="sobre-etiqueta">Última acusación</span>
+              <span class="sobre-destellos">✧</span>
+            </button>
+          </div>
+
+          <p id="progresoSobres" class="progreso-sobres">
+            0 de 3 sobres abiertos
+          </p>
+
+          <!-- MENSAJE DEL SOBRE SELECCIONADO -->
+          <div id="contenidoSobreDia5" class="contenido-sobre oculto">
+            <div class="adorno-carta-sobre">❦ ───── ✧ ───── ❦</div>
+
+            <p id="tituloSobreDia5" class="titulo-sobre">Primera acusación</p>
+
+            <p id="acusacionSobreDia5" class="acusacion-sobre"></p>
+
+            <div class="separador-sobre">✧</div>
+
+            <p id="remateSobreDia5" class="remate-sobre"></p>
+
+            <div class="adorno-carta-sobre">♡</div>
+          </div>
+
+          <p id="instruccionSobres" class="instruccion-sobres">
+            Elige un sobre para descubrir la primera prueba... ♡
+          </p>
+
+          <!-- CERTIFICADO FINAL -->
+          <div id="pergaminoDia5" class="pergamino-dia5 oculto">
+            <div class="pergamino-contenido">
+              <div class="adorno-certificado">❦ ✧ ❦</div>
+
+              <p class="etiqueta-certificado">DOCUMENTO RESERVADO</p>
+
+              <h3 class="titulo-certificado">Certificado oficial</h3>
+
+              <div class="linea-certificado">────── ✧ ──────</div>
+
+              <p class="texto-certificado">
+                Por medio del presente documento, se declara a la señorita
+                oficialmente culpable de los siguientes cargos:
+              </p>
+
+              <ul class="lista-cargos">
+                <li>Robar pensamientos sin autorización.</li>
+                <li>Excederse en encanto y belleza.</li>
+                <li>Provocar sonrisas sin hacerse responsable.</li>
+              </ul>
+
+              <p class="sentencia-certificado">SENTENCIA</p>
+
+              <p class="texto-sentencia">
+                Se le condena a seguir siendo exactamente como es.
+              </p>
+
+              <div class="sello-culpable">
+                <span>CULPABLE</span>
+              </div>
+
+              <p class="texto-apelacion">No se aceptan apelaciones. ♡</p>
+
+              <div class="firma-certificado">
+                <span>El juez de los asuntos del corazón</span>
+                <div class="linea-firma"></div>
+              </div>
+
+              <div class="adorno-certificado">✧ ❦ ✧</div>
+            </div>
+          </div>
+        </div>
+        <!-- EXPERIENCIA DEL DIA 6: UNA CONSTELACION PARA ANY -->
+        <div id="experienciaDia6" class="oculto">
+          <h2 class="titulo-any">Una constelación para Any ♡</h2>
+
+          <p class="introduccion-any">
+            Hay seis pequeñas estrellas escondiendo algo que quisiera decirte.
+            Toca cada una y descubre sus secretos, Any...
+          </p>
+
+          <div class="cielo-any">
+            <div class="brillos-any">✧　˚　⋆　✦　˚　✧</div>
+
+            <svg class="lineas-any" viewBox="0 0 300 220">
+              <line x1="45" y1="45" x2="150" y2="25" />
+              <line x1="150" y1="25" x2="255" y2="65" />
+              <line x1="255" y1="65" x2="235" y2="170" />
+              <line x1="235" y1="170" x2="120" y2="195" />
+              <line x1="120" y1="195" x2="45" y2="45" />
+              <line x1="45" y1="45" x2="235" y2="170" />
+            </svg>
+
+            <button class="estrella-any any-1" data-estrella-any="0">✦</button>
+            <button class="estrella-any any-2" data-estrella-any="1">✦</button>
+            <button class="estrella-any any-3" data-estrella-any="2">✦</button>
+            <button class="estrella-any any-4" data-estrella-any="3">✦</button>
+            <button class="estrella-any any-5" data-estrella-any="4">✦</button>
+            <button class="estrella-any any-6" data-estrella-any="5">✦</button>
+          </div>
+
+          <p id="progresoAny" class="progreso-any">
+            0 de 6 estrellas descubiertas
+          </p>
+
+          <p id="instruccionAny" class="instruccion-any">
+            Any, toca las seis estrellas y descubre lo que esconden. ♡
+          </p>
+
+          <div id="mensajeAny" class="mensaje-any">
+            Hay seis pequeñas estrellas esperando por ti...
+          </div>
+
+          <div id="finalAny" class="final-any oculto">
+            <div class="adorno-final-any">✧ ─── ♡ ─── ✧</div>
+
+            <h3>Para Any...</h3>
+
+            <p>
+              Entre tantas estrellas, tantos nombres y tantas cosas bonitas que
+              podría decir, hay una pequeña palabra que siempre me ha gustado
+              especialmente: Any.
+            </p>
+
+            <p>
+              Quizá porque cuando te llamaba así, no era simplemente un nombre.
+              Era una pequeña manera mía de acercarme a ti, de hacer que un
+              instante cualquiera se sintiera un poquito más nuestro.
+            </p>
+
+            <p>
+              Y hoy quería que esa pequeña palabra también tuviera su propio
+              lugar aquí. ♡
+            </p>
+
+            <div class="adorno-final-any">✧ ♡ ✧</div>
+          </div>
+        </div>
+
+        <!-- EXPERIENCIA DEL DIA 7: UNA CAJITA DE RECUERDOS -->
+        <div id="experienciaDia7" class="oculto">
+          <h2 class="titulo-recuerdos">Una cajita de recuerdos ♡</h2>
+
+          <p class="introduccion-recuerdos">
+            Hay momentos pequeños que merecen quedarse para siempre. Hoy preparé
+            una cajita con tres pequeños recuerdos para ti...
+          </p>
+
+          <div class="cajita-recuerdos">
+            <button class="recuerdo" data-recuerdo="0">
+              <span class="icono-recuerdo">♡</span>
+              <span>Un instante</span>
+              <small>Primer recuerdo</small>
+            </button>
+
+            <button class="recuerdo" data-recuerdo="1">
+              <span class="icono-recuerdo">✧</span>
+              <span>Un momento</span>
+              <small>Segundo recuerdo</small>
+            </button>
+
+            <button class="recuerdo" data-recuerdo="2">
+              <span class="icono-recuerdo">❀</span>
+              <span>Un detalle</span>
+              <small>Tercer recuerdo</small>
+            </button>
+          </div>
+
+          <div id="contenidoRecuerdo" class="contenido-recuerdo oculto">
+            <div class="adorno-recuerdo">✧ ── ♡ ── ✧</div>
+            <div class="marco-foto-recuerdo">
+              <!-- FOTO DEL RECUERDO 1: CAMBIAR LA RUTA CUANDO AGREGUEMOS LAS IMAGENES -->
+              <img
+                src="imagenes/recuerdo1.jpg"
+                alt="Nuestro primer recuerdo"
+                class="foto-recuerdo"
+              />
+              <p class="dedicatoria-foto">Un instante para recordar ♡</p>
+            </div>
+            <h3 id="tituloRecuerdo"></h3>
+            <p id="mensajeRecuerdo"></p>
+          </div>
+
+          <p id="progresoRecuerdos" class="progreso-recuerdos">
+            0 de 3 recuerdos descubiertos
+          </p>
+
+          <div id="finalRecuerdos" class="final-recuerdos oculto">
+            <h3>Los recuerdos también abrazan ♡</h3>
+            <p>
+              A veces no hace falta que un momento sea extraordinario para
+              convertirse en algo especial. Basta con que haya significado algo
+              para nosotros.
+            </p>
+            <p>
+              Y hay pequeños instantes que, aunque pase el tiempo, uno sigue
+              guardando con cariño. ♡
+            </p>
+          </div>
+        </div>
+
+        <!-- =====================================
+     DIA 8: UNA CANCION QUE ME HABLA DE TI
+===================================== -->
+
+        <div id="experienciaDia8" class="oculto">
+          <h2 class="titulo-cancion">
+            Una canción que todavía me habla de ti ♡
+          </h2>
+
+          <p class="introduccion-cancion">
+            Hay canciones que nos hacen recordar a alguien de una manera
+            especial... Esta es para ti, Any.
+          </p>
+
+          <!-- VIDEO DE YOUTUBE: NUESTRA CANCION -->
+          <div class="contenedor-video-dia8">
+            <iframe
+              src="https://www.youtube.com/embed/K8fIzBh-_sg"
+              title="Una canción para Any"
+              allow="
+                accelerometer;
+                autoplay;
+                clipboard-write;
+                encrypted-media;
+                gyroscope;
+                picture-in-picture;
+                web-share;
+              "
+              allowfullscreen
+            >
+            </iframe>
+          </div>
+
+          <p class="frase-video-dia8">
+            Mientras escuchas esta canción, quisiera compartirte algo... ♡
+          </p>
+
+          <!-- CARTA PARA ANY -->
+          <div id="cartaDia8" class="carta-dia8">
+            <div class="adorno-carta-dia8">✧ ─── ♡ ─── ✧</div>
+
+            <h3>Para ti, Any... ♡</h3>
+
+            <div class="texto-carta-dia8">
+              <p>
+                Quisiera que, mientras escuchas esta canción, pudieras entender
+                aunque sea un poquito todo lo que pasa por mi corazón cuando
+                pienso en ti.
+              </p>
+
+              <p>
+                No sabes cuánto extraño tenerte cerquita. A veces me descubro
+                recordando tu sonrisa, tu voz, tus ocurrencias y hasta esos
+                pequeños detalles que quizá en su momento parecían
+                insignificantes, pero que hoy daría tanto por volver a vivir.
+              </p>
+
+              <p>
+                Te extraño cada maldito día, Any. Y no lo digo por decirlo. Te
+                extraño en esos momentos en los que quisiera contarte algo,
+                cuando escucho una canción y automáticamente pienso en ti,
+                cuando recuerdo algún instante nuestro y me quedo imaginando
+                cómo sería volver a tenerte entre mis brazos.
+              </p>
+
+              <p>
+                Te amo muchísimo. Quizá mucho más de lo que alguna vez supe
+                demostrarte. Y si hay algo que quisiera que nunca olvidaras, es
+                que lo que significas para mí no se resume en los momentos
+                bonitos que compartimos. También vive en todo lo que recuerdo,
+                en lo que aprendí contigo y en ese cariño que todavía llevo
+                dentro.
+              </p>
+
+              <p>
+                No sé si algún día volveremos a compartir esos pequeños
+                momentos, si volveré a mirarte de cerca y a abrazarte sin querer
+                soltarte. Pero, si la vida nos regalara esa oportunidad,
+                quisiera hacerlo mejor, valorar cada instante y recordarte con
+                hechos lo especial que eres para mí.
+              </p>
+
+              <p>
+                Por ahora, solo quería regalarte esta canción y estas palabras.
+                No para pedirte nada, sino porque hay sentimientos que merecen
+                ser expresados.
+              </p>
+
+              <p class="cierre-carta-dia8">
+                Te amo, Any. Y si pudiera pedirle algo a este diciembre, sería
+                volver a tenerte entre mis brazos, aunque fuera un ratito más. ♡
+              </p>
+            </div>
+
+            <div class="adorno-carta-dia8">✧ ♡ ✧</div>
+          </div>
+        </div>
+
+
+<!-- =====================================
+     DIA 9: UN PEDACITO DE NUESTRA HISTORIA
+===================================== -->
+
+<div id="experienciaDia9" class="oculto">
+
+    <h2 class="titulo-recuerdos9">
+        Un pedacito de nuestra historia ♡
+    </h2>
+
+    <p class="introduccion-recuerdos9">
+        Hoy quiero llevarte por unos instantes a algunos momentos que
+        todavía guardo con muchísimo cariño... ¿Me acompañas?
+    </p>
+
+    <!-- ALBUM DE FOTOGRAFIAS -->
+
+    <div class="album-dia9">
+
+        <button class="polaroid-dia9" data-foto="0">
+            <img src="imagenes/FotoDia9_Parte1.jpg" alt="Nuestro primer recuerdo">
+            <p>Un instante ♡</p>
+        </button>
+
+        <button class="polaroid-dia9" data-foto="1">
+            <img src="imagenes/FotoDia9_Parte2.jpg" alt="Nuestra sonrisa">
+            <p>Una sonrisa ♡</p>
+        </button>
+
+        <button class="polaroid-dia9" data-foto="2">
+            <img src="imagenes/FotoDia9_Parte3.jpg" alt="Nuestro recuerdo">
+            <p>Nuestro recuerdo ♡</p>
+        </button>
+
+    </div>
+
+
+    <!-- VENTANA PARA AMPLIAR UNA SOLA FOTOGRAFIA -->
+
+    <div id="ventanaFoto9" class="ventana-foto9 oculto">
+
+        <div class="polaroid-ampliada9">
+
+            <button id="cerrarFoto9" class="cerrar-foto9">×</button>
+
+            <img id="imagenAmpliada9" src="" alt="Fotografía ampliada">
+
+            <h3 id="tituloFoto9"></h3>
+
+            <p id="dedicatoriaFoto9"></p>
+
+        </div>
+
+    </div>
+    <!-- AQUI TERMINA LA VENTANA DE FOTOGRAFIA -->
+
+
+  
+<!-- VIDEOS DE NUESTROS RECUERDOS -->
+
+<h3 class="titulo-videos9">
+    También guardé estos momentos... ♡
+</h3>
+
+<div class="videos-dia9">
+
+    <!-- PRIMER VIDEO -->
+    <div class="video-recuerdo9">
+
+        <video controls playsinline preload="metadata">
+            <source src="imagenes/VideoDia9_Parte1.mp4" type="video/mp4">
+            Tu navegador no puede reproducir este video.
+        </video>
+
+        <p>Un momento nuestro ♡</p>
+
+        <a href="imagenes/VideoDia9_Parte1.mp4" download class="descargar-video9">
+            Si no puedes reproducirlo, descárgalo aquí ♡
+        </a>
+
+    </div>
+
+    <!-- SEGUNDO VIDEO -->
+    <div class="video-recuerdo9">
+
+        <video controls playsinline preload="metadata">
+            <source src="imagenes/VideoDia9_Parte2.mp4" type="video/mp4">
+            Tu navegador no puede reproducir este video.
+        </video>
+
+        <p>Otro instante especial ♡</p>
+
+        <a href="imagenes/VideoDia9_Parte2.mp4" download class="descargar-video9">
+            Si no puedes reproducirlo, descárgalo aquí ♡
+        </a>
+
+    </div>
+
+</div>
+
+
+
+    <!-- MENSAJE FINAL -->
+
+    <div class="final-recuerdos9">
+
+        <div class="adorno-recuerdos9">
+            ✧ ─── ♡ ─── ✧
+        </div>
+
+        <h3>Qué bonito fue vivirlo contigo...</h3>
+
+        <p>
+            No sé si tú recuerdas estos momentos de la misma manera que yo,
+            pero quería compartirlos contigo porque forman parte de una
+            historia que significó muchísimo para mí.
+        </p>
+
+        <p>
+            Y si algo tengo claro, es que me alegra haber coincidido contigo
+            y haber podido vivir cada uno de estos instantes.
+        </p>
+
+        <p>
+            Gracias por formar parte de mis recuerdos más bonitos, Any. ♡
+        </p>
+
+    </div>
+
+</div>
+<!-- FIN DEL DIA 9 -->
+
+
+          <!-- =====================================
+     DIA 10: EL PEQUEÑO MUSEO DE ANY
+===================================== -->
+
+          <div id="experienciaDia10" class="oculto">
+            <h2 class="titulo-museo10">El pequeño museo de Any ♡</h2>
+
+            <p class="introduccion-museo10">
+              Hoy quiero invitarte a una exposición un poquito diferente. Aquí
+              encontrarás tres piezas muy especiales. ¡Adelante, señorita! La
+              visita comienza ahora. ✨
+            </p>
+
+            <!-- LAS TRES VITRINAS -->
+
+            <div class="galeria-museo10">
+              <button class="vitrina10" data-vitrina="0">
+                <span class="numero-vitrina10">01</span>
+                <span class="icono-vitrina10">♡</span>
+                <span class="nombre-vitrina10">Una obra de arte</span>
+                <small>Exhibición especial</small>
+                <span class="abrir-vitrina10">Descubrir ✧</span>
+              </button>
+
+              <button class="vitrina10" data-vitrina="1">
+                <span class="numero-vitrina10">02</span>
+                <span class="icono-vitrina10">❀</span>
+                <span class="nombre-vitrina10">Una pieza irrepetible</span>
+                <small>Edición única</small>
+                <span class="abrir-vitrina10">Descubrir ✧</span>
+              </button>
+
+              <button class="vitrina10" data-vitrina="2">
+                <span class="numero-vitrina10">03</span>
+                <span class="icono-vitrina10">✧</span>
+                <span class="nombre-vitrina10">Un tesoro invaluable</span>
+                <small>Valor incalculable</small>
+                <span class="abrir-vitrina10">Descubrir ✧</span>
+              </button>
+            </div>
+
+            <!-- CONTENIDO DE CADA VITRINA -->
+
+            <div id="contenidoVitrina10" class="contenido-vitrina10 oculto">
+              <div class="adorno-museo10">✧ ─── ♡ ─── ✧</div>
+              <span id="iconoContenido10" class="icono-contenido10">♡</span>
+              <h3 id="tituloVitrina10"></h3>
+              <p id="mensajeVitrina10"></p>
+            </div>
+
+            <p id="progresoMuseo10" class="progreso-museo10">
+              0 de 3 piezas descubiertas
+            </p>
+
+            <!-- CIERRE DE LA EXPOSICION -->
+
+            <div id="finalMuseo10" class="final-museo10 oculto">
+              <div class="adorno-museo10">✧ ─── ♡ ─── ✧</div>
+
+              <span class="icono-final-museo10">🏛️</span>
+
+              <h3>Exposición permanente ♡</h3>
+
+              <p>
+                Después de recorrer esta pequeña exposición, solo puedo llegar a
+                una conclusión: hay cosas bonitas en este mundo, pero algunas
+                tienen nombre propio.
+              </p>
+
+              <p>
+                Y esta exposición siempre tendrá un lugar especial para ti, Any.
+                ♡
+              </p>
+
+              <div class="sello-museo10">PIEZA ÚNICA · VALOR INVALUABLE</div>
+            </div>
+          </div>
+
+          <!-- =====================================
+     DIA 11: LA MAQUINA DE SORPRESAS
+===================================== -->
+
+          <div id="experienciaDia11" class="oculto">
+            <h2 class="titulo-maquina11">La máquina de sorpresas para Any ♡</h2>
+
+            <p class="introduccion-maquina11">
+              ¡Bienvenida a tu máquina de premios! Hay tres sorpresas
+              esperándote... ¿Cuál quieres descubrir primero? 🤭
+            </p>
+
+            <div class="maquina-premios11">
+              <div class="luces-maquina11">✦ · ✧ · ✦ · ✧ · ✦</div>
+
+              <div class="pantalla-maquina11">
+                <span>PREMIOS EXCLUSIVOS</span>
+                <p>Una sorpresa para ti, Any ♡</p>
+              </div>
+
+              <div class="capsulas-maquina11">
+                <button class="capsula11" data-premio="0">
+                  <span>♡</span>
+                </button>
+
+                <button class="capsula11" data-premio="1">
+                  <span>✧</span>
+                </button>
+
+                <button class="capsula11" data-premio="2">
+                  <span>❀</span>
+                </button>
+              </div>
+
+              <div class="botones-maquina11">
+                <button class="boton-premio11" data-premio="0">Premio 1</button>
+
+                <button class="boton-premio11" data-premio="1">Premio 2</button>
+
+                <button class="boton-premio11" data-premio="2">Premio 3</button>
+              </div>
+
+              <div class="salida-maquina11">
+                <span>♡</span>
+                <small>Tu sorpresa aparecerá aquí</small>
+              </div>
+            </div>
+
+            <div id="contenidoPremio11" class="contenido-premio11 oculto">
+              <div class="adorno-premio11">✧ ─── ♡ ─── ✧</div>
+              <span id="iconoPremio11">♡</span>
+              <h3 id="tituloPremio11"></h3>
+              <p id="mensajePremio11"></p>
+            </div>
+
+            <p id="progresoPremios11" class="progreso-premios11">
+              0 de 3 premios descubiertos
+            </p>
+
+            <div id="finalPremios11" class="final-premios11 oculto">
+              <div class="adorno-premio11">✧ ─── ♡ ─── ✧</div>
+              <h3>¡Colección completada! 🎁</h3>
+              <p>
+                ¡Felicidades! Has conseguido los tres premios. No sé qué hiciste
+                para desbloquearlos, pero debo admitir que tienes bastante
+                talento para llamar mi atención. Y eso que todavía no has visto
+                todos tus premios. 🤭♡
+              </p>
+            </div>
+          </div>
+
+          <!-- =====================================
+     DIA 12: UNA AVENTURA CONTIGO
+===================================== -->
+
+          <div id="experienciaDia12" class="oculto">
+            <h2 class="titulo-aventura12">Una aventura contigo ✨</h2>
+
+            <p class="introduccion-aventura12">
+              Hoy serás la protagonista de una pequeña aventura. Tú tomarás las
+              decisiones y descubrirás qué sorpresas esconde cada camino.
+              ¿Preparada, Any? ♡
+            </p>
+
+            <div class="escena-aventura12">
+              <div class="decoracion-aventura12">✧ ⋆ ✦ ⋆ ✧</div>
+
+              <div class="historia-aventura12">
+                <span id="numeroPaso12">CAPÍTULO 1</span>
+                <h3 id="tituloPaso12">El comienzo de la aventura</h3>
+                <p id="textoPaso12">
+                  Frente a ti aparecen tres caminos misteriosos. Cada uno guarda
+                  una experiencia diferente. ¿Cuál elegirás?
+                </p>
+              </div>
+
+              <div id="opcionesAventura12" class="opciones-aventura12">
+                <button class="opcion-aventura12" data-opcion="0">
+                  🌸 Un jardín mágico
+                </button>
+
+                <button class="opcion-aventura12" data-opcion="1">
+                  🌙 Un lugar bajo las estrellas
+                </button>
+
+                <button class="opcion-aventura12" data-opcion="2">
+                  🎡 Una feria llena de luces
+                </button>
+              </div>
+
+              <div class="decoracion-aventura12">✧ ─── ♡ ─── ✧</div>
+            </div>
+
+            <div id="finalAventura12" class="final-aventura12 oculto">
+              <div class="decoracion-aventura12">✧ ⋆ ♡ ⋆ ✧</div>
+
+              <span class="icono-final-aventura12">🏆</span>
+
+              <h3>¡Aventura completada!</h3>
+
+              <p id="resultadoAventura12"></p>
+
+              <div id="resumenAventura12"></div>
+
+              <p class="despedida-aventura12">
+                Gracias por jugar esta pequeña aventura, Any. Espero que hayas
+                disfrutado el recorrido. ♡
+              </p>
+            </div>
+          </div>
+          <!-- =====================================
+     DIA 13: SI PUDIERAS VER LO QUE YO VEO
+===================================== -->
+
+          <div id="experienciaDia13" class="oculto">
+            <div class="experiencia13">
+              <div class="encabezado13">
+                <span class="decoracion13">✧･ﾟ: *✧･ﾟ:* ♡ *:･ﾟ✧*:･ﾟ✧</span>
+
+                <h2>Si pudieras ver lo que yo veo...</h2>
+
+                <p>
+                  Hay tres pequeñas ventanas que guardan algunas cosas que quizá
+                  nunca te dije.
+                </p>
+              </div>
+
+              <div class="ventanas13">
+                <button class="ventana13" data-ventana="0">
+                  <span class="icono-ventana13">♡</span>
+
+                  <span class="titulo-ventana13"> Lo que se ve </span>
+
+                  <span class="texto-ventana13"> Toca para descubrir </span>
+                </button>
+
+                <button class="ventana13" data-ventana="1">
+                  <span class="icono-ventana13">✿</span>
+
+                  <span class="titulo-ventana13">
+                    Lo que no siempre se ve
+                  </span>
+
+                  <span class="texto-ventana13"> Toca para descubrir </span>
+                </button>
+
+                <button class="ventana13" data-ventana="2">
+                  <span class="icono-ventana13">✧</span>
+
+                  <span class="titulo-ventana13"> Lo que quizá no sabes </span>
+
+                  <span class="texto-ventana13"> Toca para descubrir </span>
+                </button>
+              </div>
+
+              <div id="contenidoVentana13" class="contenido-ventana13 oculto">
+                <div id="iconoContenido13">♡</div>
+
+                <h3 id="tituloVentana13"></h3>
+
+                <p id="mensajeVentana13"></p>
+              </div>
+
+              <p id="progresoVentanas13">0 de 3 ventanas descubiertas</p>
+
+              <div id="finalVentanas13" class="final-ventanas13 oculto">
+                <div class="decoracion-final13">♡ ✧ ♡</div>
+
+                <h3>Un último pensamiento...</h3>
+
+                <p>
+                  A veces quisiera que pudieras mirarte por un instante desde
+                  mis ojos. Quizá así entenderías por qué hay tantas cosas de ti
+                  que me parecen bonitas, incluso aquellas que tú probablemente
+                  ni siquiera notas. No es solamente tu sonrisa o tu mirada,
+                  sino también esas pequeñas cosas que hacen que seas tú. Y
+                  aunque no siempre encuentre las palabras para explicarlo,
+                  todavía hay mucho de ti que admiro y que guardo con cariño. ♡
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- =====================================
+     DIA 14: UNA CARTA QUE NO ESPERABA
+===================================== -->
+
+          <div id="experienciaDia14" class="oculto">
+            <div class="experiencia14">
+              <div class="decoracion14">✧･ﾟ: *✧･ﾟ:* ♡ *:･ﾟ✧*:･ﾟ✧</div>
+
+              <h2>Una carta que no esperaba...</h2>
+
+              <p class="introduccion14">
+                Parece que alguien dejó un pequeño sobre para ti. ¿Te atreves a
+                descubrir qué guarda? ♡
+              </p>
+
+              <div class="sobre14" id="sobre14">
+                <div class="cuerpo-sobre14"></div>
+
+                <div class="solapa-sobre14"></div>
+
+                <div class="sello-sobre14">♡</div>
+              </div>
+
+              <button id="abrirCarta14" class="boton-carta14">
+                Abrir mi carta ♡
+              </button>
+
+              <div id="carta14" class="carta14 oculto">
+                <div class="decoracion-carta14">♡ ✧ ♡</div>
+
+                <h3>Unas cositas que quería decirte...</h3>
+
+                <p>
+                  Hay cosas que por más que uno intente disimular, simplemente
+                  se le escapan… como las ganas de hacerte sonreír, de
+                  molestarte un poquito de vez en cuando o de encontrar alguna
+                  excusa tonta para hablar contigo. Creo que contigo me pasa eso
+                  más de lo que debería admitir. Y aunque a veces no sepa cómo
+                  expresarlo, me sigue gustando esa facilidad que tienes para
+                  aparecer en mis pensamientos. Así que no te acostumbres
+                  demasiado... aunque quizá ya sea un poquito tarde. ♡
+                </p>
+
+                <div class="firma14">Con cariño, alguien que te quiere ♡</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- =====================================
+     DIA 15: UN PEQUEÑO CAOS COQUETO
+===================================== -->
+
+          <div id="experienciaDia15" class="oculto">
+            <div class="experiencia15">
+              <div class="decoracion15">✨ 😏 ✨</div>
+
+              <h2>Un pequeño caos coqueto</h2>
+
+              <p class="subtitulo15">
+                Hoy no vengo a ponerme cursi... vengo a molestarte un poquito. ♡
+              </p>
+
+              <div class="maquina15">
+                <div class="contador15">
+                  Sorpresa <span id="contador15">0</span> de 8
+                </div>
+
+                <div id="mensajeSorpresa15" class="mensaje15">
+                  <span class="emoji15">🎁</span>
+                  <h3>¿Te atreves?</h3>
+                  <p>
+                    Presiona el botón y descubre qué tontería tengo preparada
+                    para ti.
+                  </p>
+                </div>
+
+                <button id="botonSorpresa15" class="boton15">
+                  Descubrir sorpresa 😏
+                </button>
+              </div>
+
+              <div class="pregunta15">
+                <h3>Y una última cosita...</h3>
+
+                <p>Si estuviera molestándote ahora mismo, ¿qué harías?</p>
+
+                <div class="opciones15">
+                  <label>
+                    <input
+                      type="radio"
+                      name="respuesta15"
+                      value="Te ignoraría, obviamente."
+                    />
+                    Te ignoraría, obviamente.
+                  </label>
+
+                  <label>
+                    <input
+                      type="radio"
+                      name="respuesta15"
+                      value="Te devolvería las molestias."
+                    />
+                    Te devolvería las molestias.
+                  </label>
+
+                  <label>
+                    <input
+                      type="radio"
+                      name="respuesta15"
+                      value="Te miraría con cara de pocos amigos."
+                    />
+                    Te miraría con cara de pocos amigos.
+                  </label>
+
+                  <label>
+                    <input
+                      type="radio"
+                      name="respuesta15"
+                      value="Depende de qué tan insoportable estés."
+                    />
+                    Depende de qué tan insoportable estés.
+                  </label>
+                </div>
+
+                <button id="enviarRespuesta15" class="boton15">
+                  Enviar respuesta ♡
+                </button>
+
+                <p id="estadoRespuesta15"></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- =====================================
+     DIA 16: HOY QUIERO LEERTE
+===================================== -->
+
+          <div id="experienciaDia16" class="oculto">
+            <div class="experiencia16">
+              <div class="decoracion16">💌 ✨ 💗</div>
+
+              <h2>Hoy quiero leerte...</h2>
+
+              <p class="subtitulo16">
+                No hay respuestas correctas ni incorrectas. Solo quiero conocer
+                un poquito más lo que piensas. ♡
+              </p>
+
+              <div class="preguntaTarjeta16">
+                <span class="numeroPregunta16">PREGUNTA 1</span>
+
+                <h3>¿Qué plan elegirías para una tarde libre?</h3>
+
+                <div class="opciones16">
+                  <label>
+                    <input
+                      type="radio"
+                      name="pregunta16_1"
+                      value="Una tarde de películas"
+                    />
+                    🎬 Una tarde de películas
+                  </label>
+
+                  <label>
+                    <input
+                      type="radio"
+                      name="pregunta16_1"
+                      value="Salir a caminar sin rumbo"
+                    />
+                    🚶 Salir a caminar sin rumbo
+                  </label>
+
+                  <label>
+                    <input
+                      type="radio"
+                      name="pregunta16_1"
+                      value="Comer algo rico"
+                    />
+                    🍓 Comer algo rico
+                  </label>
+
+                  <label>
+                    <input
+                      type="radio"
+                      name="pregunta16_1"
+                      value="Quedarme descansando"
+                    />
+                    💤 Quedarme descansando
+                  </label>
+                </div>
+
+                <button class="boton16" id="enviarPregunta16_1">
+                  Enviar respuesta ♡
+                </button>
+
+                <p id="estado16_1"></p>
+              </div>
+
+              <div class="preguntaTarjeta16">
+                <span class="numeroPregunta16">PREGUNTA 2</span>
+
+                <h3>¿Qué cosa pequeña consigue alegrarte el día?</h3>
+
+                <textarea
+                  id="respuesta16_2"
+                  placeholder="Puedes escribir lo que quieras..."
+                  rows="4"
+                ></textarea>
+
+                <button class="boton16" id="enviarPregunta16_2">
+                  Enviar respuesta ♡
+                </button>
+
+                <p id="estado16_2"></p>
+              </div>
+
+              <div class="preguntaTarjeta16">
+                <span class="numeroPregunta16">PREGUNTA 3</span>
+
+                <h3>¿Qué es algo que siempre has querido hacer?</h3>
+
+                <textarea
+                  id="respuesta16_3"
+                  placeholder="Te leo, sin apuros..."
+                  rows="4"
+                ></textarea>
+
+                <button class="boton16" id="enviarPregunta16_3">
+                  Enviar respuesta ♡
+                </button>
+
+                <p id="estado16_3"></p>
+              </div>
+
+              <div class="preguntaTarjeta16 preguntaFinal16">
+                <span class="numeroPregunta16">UNA ÚLTIMA COSITA</span>
+
+                <h3>¿Hay algo que quieras decirme?</h3>
+
+                <p>
+                  Puede ser cualquier cosa, incluso una tontería. Prometo leerte
+                  con atención. 🤭
+                </p>
+
+                <textarea
+                  id="respuesta16_4"
+                  placeholder="Este espacio es tuyo..."
+                  rows="5"
+                ></textarea>
+
+                <button class="boton16" id="enviarPregunta16_4">
+                  Enviar mi último mensaje 💌
+                </button>
+
+                <p id="estado16_4"></p>
+              </div>
+            </div>
+          </div>
+
+          <!-- =====================================
+     DIA 17: ¿QUE HACEMOS?
+===================================== -->
+
+          <div id="experienciaDia17" class="oculto">
+            <div class="experiencia17">
+              <div class="decoracion17">✨ 🎀 ✨</div>
+
+              <h2>¿Qué hacemos?</h2>
+
+              <p class="subtitulo17">
+                Tengo algunas ideas, pero esta vez quiero que tú elijas. 😏
+              </p>
+
+              <div class="planes17">
+                <label class="opcion17">
+                  <input
+                    type="radio"
+                    name="plan17"
+                    value="Una tarde de películas"
+                  />
+
+                  <span class="emojiPlan17">🎬</span>
+
+                  <span class="textoPlan17">
+                    <strong>Una tarde de películas</strong>
+                    <small>Algo rico, una película y cero apuros.</small>
+                  </span>
+                </label>
+
+                <label class="opcion17">
+                  <input
+                    type="radio"
+                    name="plan17"
+                    value="Una caminata sin rumbo"
+                  />
+
+                  <span class="emojiPlan17">🚶</span>
+
+                  <span class="textoPlan17">
+                    <strong>Una caminata sin rumbo</strong>
+                    <small>Salir, conversar y ver a dónde llegamos.</small>
+                  </span>
+                </label>
+
+                <label class="opcion17">
+                  <input
+                    type="radio"
+                    name="plan17"
+                    value="Un momento tranquilo juntos"
+                  />
+
+                  <span class="emojiPlan17">☕</span>
+
+                  <span class="textoPlan17">
+                    <strong>Un momento tranquilo juntos</strong>
+                    <small>Sin planes complicados, solo disfrutar.</small>
+                  </span>
+                </label>
+
+                <label class="opcion17">
+                  <input
+                    type="radio"
+                    name="plan17"
+                    value="Escribe lo que tú quieras"
+                  />
+
+                  <span class="emojiPlan17">💌</span>
+
+                  <span class="textoPlan17">
+                    <strong>Escribe lo que tú quieras</strong>
+                    <small>Quizás tienes una idea mejor que las mías.</small>
+                  </span>
+                </label>
+              </div>
+
+              <div id="mensajeLibre17" class="mensajeLibre17 oculto">
+                <p>Entonces sorpréndeme con tu idea. 🤭</p>
+
+                <textarea
+                  id="textoPlan17"
+                  rows="4"
+                  placeholder="¿Qué te gustaría hacer?"
+                ></textarea>
+              </div>
+
+              <button id="enviarPlan17" class="boton17">
+                Esta es mi elección ♡
+              </button>
+
+              <p id="estadoPlan17"></p>
+            </div>
+          </div>
+
+          <!-- =====================================
+     DIA 18: LABORATORIO DE LOCURAS
+===================================== -->
+
+          <div id="experienciaDia18" class="oculto">
+            <div class="experiencia18">
+              <div class="decoracion18">✨ 🧪 ✨</div>
+
+              <h2>El laboratorio de pequeñas locuras</h2>
+
+              <p class="subtitulo18">
+                Bienvenida, señorita científica. Hoy tenemos tres experimentos
+                preparados...
+              </p>
+
+              <p class="instruccion18">
+                Elige un frasquito y descubre qué contiene. 🤭
+              </p>
+
+              <div class="frascos18">
+                <button class="frasco18" onclick="abrirPocion18(1)">
+                  <span class="iconoFrasco18">😂</span>
+                  <strong>Poción de la risa</strong>
+                  <small>¿Qué habrá aquí?</small>
+                </button>
+
+                <button class="frasco18" onclick="abrirPocion18(2)">
+                  <span class="iconoFrasco18">🔮</span>
+                  <strong>Poción de la curiosidad</strong>
+                  <small>Un pequeño misterio...</small>
+                </button>
+
+                <button class="frasco18" onclick="abrirPocion18(3)">
+                  <span class="iconoFrasco18">😏</span>
+                  <strong>Poción traviesa</strong>
+                  <small>Esta puede ser peligrosa...</small>
+                </button>
+              </div>
+
+              <div id="resultadoPocion18" class="resultadoPocion18 oculto">
+                <span id="emojiPocion18"></span>
+                <h3 id="tituloPocion18"></h3>
+                <p id="mensajePocion18"></p>
+              </div>
+
+              <p class="finalLaboratorio18">🧪 Experimentos disponibles: 3</p>
+            </div>
+          </div>
+
+          <!-- =====================================
+     DIA 19: LO QUE APRENDI GRACIAS A TI
+===================================== -->
+
+          <div id="experienciaDia19" class="oculto">
+            <div class="experiencia19">
+              <div class="decoracion19">🕯️ ✦ 🕯️</div>
+
+              <p class="etiqueta19">Una página de mi diario</p>
+
+              <h2>Lo que aprendí gracias a ti</h2>
+
+              <p class="introduccion19">
+                Hay personas que llegan a nuestra vida y terminan enseñándonos
+                más de lo que imaginamos...
+              </p>
+
+              <div class="sobre19" id="sobre19">
+                <div class="sello19">♡</div>
+
+                <p>Para ti, Any</p>
+
+                <button class="botonAbrir19" onclick="abrirCarta19()">
+                  Abrir mi carta
+                </button>
+              </div>
+
+              <div id="carta19" class="carta19 oculto">
+                <p class="saludo19">Any...</p>
+
+                <p>
+                  Si hay algo que aprendí gracias a ti, es que una persona puede
+                  convertirse en alguien muy especial sin siquiera darse cuenta.
+                </p>
+
+                <p>
+                  Contigo aprendí a valorar esos pequeños momentos: las
+                  conversaciones, las risas, las bromas y hasta esas pequeñas
+                  ocurrencias que a veces solo nosotros entendíamos.
+                </p>
+
+                <p>
+                  También aprendí que no hace falta tener un plan extraordinario
+                  para disfrutar de alguien. A veces bastaba con verte,
+                  escucharte o molestarte un ratito... aunque admito que
+                  molestarte siempre fue una de mis actividades favoritas. 🤭
+                </p>
+
+                <p>
+                  Y si te soy sincero, todavía hay muchas cosas de ti que me
+                  sacan una sonrisa. No sé si eso sea culpa tuya o si
+                  simplemente tienes un talento especial para meterte en mis
+                  pensamientos. 😏
+                </p>
+
+                <p>
+                  Solo quería que supieras que conocerte dejó cosas bonitas en
+                  mí, y que hay momentos que sigo guardando con muchísimo
+                  cariño.
+                </p>
+
+                <p class="despedida19">
+                  Con cariño... y un poquito de picardía. ♡
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- =====================================
+     DIA 20: EXPEDIENTE SECRETO DE ANY
+===================================== -->
+
+          <div id="experienciaDia20" class="oculto">
+            <div class="experiencia20">
+              <div class="encabezadoExp20">
+                <span>🕵️‍♀️</span>
+                <p>ARCHIVO CONFIDENCIAL</p>
+                <span>🔎</span>
+              </div>
+
+              <div class="selloConfidencial20">CONFIDENCIAL</div>
+
+              <h2>El expediente secreto de Any</h2>
+
+              <p class="introduccion20">
+                Se ha iniciado una investigación sobre una señorita bastante
+                sospechosa... y tú eres la principal implicada. 🤨
+              </p>
+
+              <div class="datosExp20">
+                <p><strong>EXPEDIENTE:</strong> N.º 020</p>
+                <p><strong>INVESTIGADA:</strong> Any</p>
+                <p><strong>ESTADO:</strong> Bajo investigación</p>
+              </div>
+
+              <p class="instruccion20">
+                Abre los archivos para descubrir las pruebas.
+              </p>
+
+              <div class="archivos20">
+                <button class="archivo20" onclick="abrirArchivo20(1)">
+                  <span>📁</span>
+                  <strong>CASO 001</strong>
+                  <small>La sospechosa sonrisa</small>
+                  <em>ABRIR ARCHIVO</em>
+                </button>
+
+                <button class="archivo20" onclick="abrirArchivo20(2)">
+                  <span>📁</span>
+                  <strong>CASO 002</strong>
+                  <small>Peligro de encanto</small>
+                  <em>ABRIR ARCHIVO</em>
+                </button>
+
+                <button class="archivo20" onclick="abrirArchivo20(3)">
+                  <span>📁</span>
+                  <strong>CASO 003</strong>
+                  <small>El principal sospechoso</small>
+                  <em>ABRIR ARCHIVO</em>
+                </button>
+              </div>
+
+              <div id="contenidoArchivo20" class="contenidoArchivo20 oculto">
+                <div class="prueba20">🔍 PRUEBA ENCONTRADA</div>
+
+                <h3 id="tituloArchivo20"></h3>
+
+                <p id="mensajeArchivo20"></p>
+              </div>
+
+              <div id="veredicto20" class="veredicto20 oculto">
+                <span>⚖️</span>
+
+                <h3>VEREDICTO FINAL</h3>
+
+                <p>
+                  Después de una investigación exhaustiva, se confirma que esta
+                  señorita es culpable de quedarse en mis pensamientos más de lo
+                  permitido. 😏
+                </p>
+
+                <strong>CASO CERRADO... ¿O NO? ♡</strong>
+              </div>
+
+              <p class="progresoExp20" id="progresoExp20">
+                Archivos descubiertos: 0 de 3
+              </p>
+            </div>
+          </div>
+
+          <div id="experienciaDia21" class="oculto">
+            <div class="experiencia21">
+              <div class="decoracion21">🤫 ♡ ✦</div>
+
+              <p class="etiqueta21">UNOS SECRETITOS PARA TI</p>
+
+              <h2>Una cajita de confesiones</h2>
+
+              <p class="introduccion21">
+                Hay algunas cosas que quizás nunca te dije... y creo que hoy es
+                un buen momento para confesarlas. ¿Te atreves a descubrirlas? 🤭
+              </p>
+
+              <div class="cajita21" id="cajita21">
+                <div class="tapa21">♡</div>
+                <div class="cuerpo21">🎁</div>
+                <p>Una cajita para Any</p>
+                <button onclick="abrirCajita21()">Abrir cajita</button>
+              </div>
+
+              <div id="confesiones21" class="confesiones21 oculto">
+                <button class="papel21" onclick="mostrarConfesion21(1)">
+                  <span>01</span>
+                  <strong>Tu desorden también me gustaba</strong>
+                  <small>Una confesión ❤️</small>
+                </button>
+
+                <button class="papel21" onclick="mostrarConfesion21(2)">
+                  <span>02</span>
+                  <strong>Me gustaba hacerte renegar</strong>
+                  <small>Una pequeña travesura 😏</small>
+                </button>
+
+                <button class="papel21" onclick="mostrarConfesion21(3)">
+                  <span>03</span>
+                  <strong>Mi compañera de chismes</strong>
+                  <small>Una verdad 🥹</small>
+                </button>
+
+                <button class="papel21" onclick="mostrarConfesion21(4)">
+                  <span>04</span>
+                  <strong>Todavía me pones nervioso</strong>
+                  <small>Un secreto 🤭</small>
+                </button>
+
+                <div
+                  id="contenidoConfesion21"
+                  class="contenidoConfesion21 oculto"
+                >
+                  <span id="emojiConfesion21"></span>
+                  <h3 id="tituloConfesion21"></h3>
+                  <p id="textoConfesion21"></p>
+                </div>
+
+                <div id="finalConfesiones21" class="finalConfesiones21 oculto">
+                  <p>
+                    Y bueno... creo que terminé contando más de la cuenta.
+                    JAJAJA. 🤭 Solo quería compartir contigo algunas cositas que
+                    todavía recuerdo y que quizás nunca te había dicho de esta
+                    manera. No tienes que responder nada, solo quería que las
+                    conocieras.
+                  </p>
+                  <strong>
+                    Y ahora sí, cierra la cajita antes de que siga confesando
+                    más cosas. 😳
+                  </strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- DIA 22: LAS PEQUEÑAS COSAS QUE ME ENCANTAN DE TI -->
+
+          <div id="experienciaDia22" class="oculto">
+            <div class="experiencia22">
+              <div class="decoracion22">🌷 ✿ 🌷</div>
+
+              <p class="etiqueta22">UN RAMITO DE DETALLES</p>
+
+              <h2>Las pequeñas cosas que me encantan de ti</h2>
+
+              <p class="introduccion22">
+                A veces hay detalles que quizás pasan desapercibidos, pero yo
+                todavía los recuerdo... Hoy quiero mostrarte algunos. ♡
+              </p>
+
+              <div class="jardin22">
+                <button class="flor22" onclick="mostrarDetalle22(1)">
+                  <span>🌸</span>
+                  <strong>Tu forma de ser</strong>
+                  <small>Descúbrelo</small>
+                </button>
+
+                <button class="flor22" onclick="mostrarDetalle22(2)">
+                  <span>🌷</span>
+                  <strong>Tus ojitos marrones</strong>
+                  <small>Descúbrelo</small>
+                </button>
+
+                <button class="flor22" onclick="mostrarDetalle22(3)">
+                  <span>🌺</span>
+                  <strong>Tus cachetitos</strong>
+                  <small>Descúbrelo</small>
+                </button>
+
+                <button class="flor22" onclick="mostrarDetalle22(4)">
+                  <span>🌼</span>
+                  <strong>Tu carácter</strong>
+                  <small>Descúbrelo</small>
+                </button>
+
+                <button class="flor22" onclick="mostrarDetalle22(5)">
+                  <span>💐</span>
+                  <strong>Ese algo que te hace única</strong>
+                  <small>Descúbrelo</small>
+                </button>
+              </div>
+
+              <div id="detalleFlor22" class="detalleFlor22 oculto">
+                <div id="emojiFlor22"></div>
+                <h3 id="tituloFlor22"></h3>
+                <p id="mensajeFlor22"></p>
+              </div>
+
+              <div id="finalJardin22" class="finalJardin22 oculto">
+                <p>
+                  Así que ya sabes, señorita, tienes varias cualidades
+                  sospechosamente encantadoras. Y no, no aceptaré reclamos sobre
+                  el color de tus ojos. El investigador ya tiene su veredicto.
+                  JAJAJA. 🤭
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- DÍA 23 -->
+          <div id="experienciaDia23" class="oculto">
+            <div class="experiencia23">
+              <div class="intro23">
+                <span class="luna23">🌙</span>
+                <h2>Lo que todavía provocas en mí</h2>
+                <p>
+                  Hay cosas que no siempre digo, pero que todavía están ahí. Hoy
+                  quiero compartirte algunas...
+                </p>
+                <p class="instruccion23">
+                  Dale play a la canción y descubre cada momento. ♡
+                </p>
+              </div>
+
+              <div class="musica23">
+                <div class="portadaMusica23">
+                  <span>🌙</span>
+                  <h3>Luna</h3>
+                  <p>Zoé</p>
+                </div>
+
+                <p class="descripcionMusica23">
+                  Una canción para acompañar este pequeño momento contigo. ♡
+                </p>
+
+                <a
+                  class="botonMusica23"
+                  href="https://www.youtube.com/watch?v=eIsqxj9cIfc"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  ▶ Escuchar canción en YouTube
+                </a>
+              </div>
+            </div>
+
+            <div class="momentos23">
+              <p class="subtitulo23">Cuatro pequeñas cosas...</p>
+
+              <button onclick="mostrarMomento23(1)">✨ Tu sonrisa</button>
+              <button onclick="mostrarMomento23(2)">🫣 Tu cercanía</button>
+              <button onclick="mostrarMomento23(3)">
+                🌷 Los pequeños momentos
+              </button>
+              <button onclick="mostrarMomento23(4)">
+                ❤️ Lo que todavía siento
+              </button>
+            </div>
+
+            <div id="contenidoMomento23" class="contenidoMomento23 oculto">
+              <span id="emojiMomento23"></span>
+              <h3 id="tituloMomento23"></h3>
+              <p id="textoMomento23"></p>
+            </div>
+
+            <div id="finalDia23" class="finalDia23 oculto">
+              <p>
+                No sé si algún día volveremos a compartir tantos momentos como
+                antes, pero si algo tengo claro es que todavía hay una parte de
+                mí que sonríe cuando se trata de ti. ♡
+              </p>
+            </div>
+          </div>
+        </div>
+        <!-- FIN DÍA 23 -->
+
+        <!-- DÍA 24 -->
+        <div id="experienciaDia24" class="oculto">
+          <div class="experiencia24">
+            <div class="sobre24" onclick="abrirCarta24()">
+              <span>💌</span>
+              <h2>Una carta para ti</h2>
+              <p>Hay algo que quiero contarte, My Any...</p>
+              <button>ABRIR MI CARTA ♡</button>
+            </div>
+
+            <div id="cartaAbierta24" class="cartaAbierta24 oculto">
+              <div class="contenidoCarta24">
+                <span>♡</span>
+                <h2>Para mi Any</h2>
+
+                <div id="textoCarta24">
+                  <p><strong>Mi niña:</strong></p>
+
+                  <p>
+                    No sabía muy bien cómo empezar esta carta, porque hay tantas
+                    cosas que quisiera contarte que siento que ni siquiera estas
+                    palabras serían suficientes. Pero quería aprovechar este día
+                    para hablarte desde lo más sincero de mi corazón y recordar
+                    un poquito de nuestra historia.
+                  </p>
+
+                  <p>
+                    ¿Te acuerdas de cómo empezó todo? JAJAJA. Es curioso pensar
+                    que al principio éramos prácticamente dos desconocidos. Nos
+                    conocimos en el colegio, pero entre las clases virtuales por
+                    la pandemia y después las presenciales, casi ni hablábamos.
+                    Hasta que llegó aquel proyecto de CT y terminamos
+                    coincidiendo en la casa de nuestra compañera.
+                  </p>
+
+                  <p>
+                    Todavía recuerdo ese día, cuando jugamos, me quitaste la
+                    zapatilla y empezamos a conocernos un poquito más. Quién
+                    diría que algo tan sencillo terminaría convirtiéndose en una
+                    historia tan importante para mí.
+                  </p>
+
+                  <p>
+                    Después empezamos a hacer más trabajos juntos, a conversar y
+                    a compartir cada vez más tiempo. Y llegaron nuestros
+                    primeros momentos especiales: aquel primer beso en una
+                    esquina afuera del colegio, aquella noche bajo la luna...
+                    nuestra primera salida, cuando te entregué esa cartita en un
+                    sobre negro con un corazón. Y JAJAJA, cómo olvidar que un
+                    perro me mordió por defenderte. Hasta ahora tengo la
+                    cicatriz, por si algún día necesitas pruebas de aquella
+                    aventura.
+                  </p>
+
+                  <p>
+                    También recuerdo aquel día en que te invité a comer ceviche
+                    y pedimos un barco para dos personas. JAJAJA, creo que nos
+                    emocionamos demasiado porque ni siquiera pudimos terminarlo.
+                    Son esos pequeños recuerdos los que todavía me sacan una
+                    sonrisa.
+                  </p>
+
+                  <p>
+                    Recuerdo nuestras conversaciones, los chismes que nos
+                    contábamos, nuestras bromas y la manera en que te decía «My
+                    Any» o «mi niña». Recuerdo nuestros cumpleaños, tu 17 de
+                    septiembre y nuestro 17 de agosto. Recuerdo cuando nos
+                    decíamos amor y todas esas pequeñas cosas que, aunque quizás
+                    parecían normales en ese momento, hoy significan muchísimo
+                    para mí.
+                  </p>
+
+                  <p>
+                    Pero no quiero que esta carta sea solamente para recordar lo
+                    bonito. También quiero hablarte de lo que hice mal.
+                  </p>
+
+                  <p>
+                    Sé que hubo momentos en los que te fallé, te hice sentir mal
+                    y terminé decepcionándote. No tengo excusas para
+                    justificarlo ni quiero esconderme detrás de ninguna
+                    explicación. Reconozco que dejé de darte el tiempo y la
+                    atención que merecías. En lugar de cuidar lo que teníamos,
+                    muchas veces terminé dedicando mi tiempo a otras personas y
+                    descuidando a alguien que era realmente importante para mí.
+                  </p>
+
+                  <p>Y me arrepiento muchísimo de eso.</p>
+
+                  <p>
+                    Me duele saber que pude hacerte sentir que no eras mi
+                    prioridad, cuando debí demostrarte con mis acciones lo
+                    importante que eras. No puedo cambiar lo que pasó, tampoco
+                    puedo pedirte que olvides lo que te hice sentir. Si pudiera
+                    volver atrás, haría muchas cosas de manera diferente: te
+                    daría más detalles, compartiría más tiempo contigo,
+                    prestaría atención a esas pequeñas cosas que te hacían feliz
+                    y nunca daría por sentado el cariño que me dabas.
+                  </p>
+
+                  <p>
+                    No te digo esto para que sientas pena por mí ni para que
+                    pienses que tienes que perdonarme. Sé que el arrepentimiento
+                    no borra el daño y que las palabras por sí solas no
+                    demuestran un cambio. Simplemente quiero que sepas que he
+                    pensado mucho en mis errores y que de verdad quisiera ser
+                    una mejor persona.
+                  </p>
+
+                  <p>
+                    También quiero ser sincero con algo que quizás ya imaginas:
+                    todavía te extraño muchísimo.
+                  </p>
+
+                  <p>
+                    A veces tengo unas ganas enormes de escribirte, preguntarte
+                    cómo estás, contarte alguna tontería o simplemente invitarte
+                    a salir. Extraño poder hablar contigo, contarnos chismes y
+                    compartir esos pequeños momentos que antes eran parte de
+                    nuestros días.
+                  </p>
+
+                  <p>
+                    Incluso recuerdo aquel último abrazo que te pedí. Me habría
+                    gustado que naciera de ti, no tener que pedirlo, pero aun
+                    así lo guardo con mucho cariño.
+                  </p>
+
+                  <p>
+                    No sé qué sientes ahora, ni qué lugar ocupo en tu vida. Sé
+                    que estás haciendo la tuya, conociendo personas y viviendo
+                    nuevas experiencias, y no quiero juzgarte por eso. Aunque a
+                    veces me duela, entiendo que tienes derecho a ser feliz y
+                    elegir tu propio camino.
+                  </p>
+
+                  <p>
+                    Yo solamente quería que supieras que, a pesar de todo,
+                    todavía te quiero. Que sigo recordando nuestra historia con
+                    cariño y que me arrepiento de las veces en que no supe
+                    cuidarla como debía.
+                  </p>
+
+                  <p>
+                    Si algún día tuviera la oportunidad de volver a compartir
+                    algo contigo, no quisiera repetir los mismos errores. Me
+                    gustaría conocerte nuevamente, escucharte, hacerte reír,
+                    cuidar los pequeños detalles y demostrarte con hechos que
+                    puedo hacer las cosas mejor. No quiero prometerte que seré
+                    perfecto, porque no lo soy, pero sí que estoy dispuesto a
+                    trabajar en mí y aprender de lo que hice mal.
+                  </p>
+
+                  <p>
+                    Y hay algo más que quiero contarte. Quizás no lo imagines,
+                    pero he pasado muchos días y madrugadas preparando este
+                    pequeño calendario para ti. He dedicado tiempo a pensar qué
+                    podría hacerte sonreír, qué recuerdos compartirte y qué
+                    pequeñas sorpresas podrían acompañarte durante diciembre.
+                    Cada día lo fui preparando con ilusión, pensando en ti y
+                    recordando muchas de las cosas que vivimos. No sé cómo
+                    recibirás todo esto, pero quería que supieras que detrás de
+                    cada detalle hay alguien que todavía te recuerda con
+                    muchísimo cariño y que puso una parte de su corazón en cada
+                    sorpresa.
+                  </p>
+
+                  <p>Y ahora viene algo que quisiera pedirte...</p>
+
+                  <p>
+                    <strong
+                      >Mi Any, ¿aceptarías que te invite a salir este 24 de
+                      diciembre?</strong
+                    >
+                  </p>
+
+                  <p>
+                    Me gustaría compartir un ratito contigo, conversar, reírnos
+                    y crear un recuerdo bonito, sin presiones ni expectativas.
+                    Yo quisiera invitarte y encargarme del plan. Tú solamente
+                    tendrías que escoger la hora que te gustaría.
+                  </p>
+
+                  <p>
+                    No sé si esta invitación tendrá un sí o un no, y quiero que
+                    sepas que respetaré cualquiera de tus respuestas. No quiero
+                    que te sientas obligada a aceptar nada.
+                  </p>
+
+                  <p>
+                    Gracias por haber sido parte de mi historia, por todos los
+                    momentos que vivimos y por los recuerdos que todavía guardo
+                    con tanto cariño.
+                  </p>
+
+                  <p>Feliz Navidad adelantada, mi niña.</p>
+
+                  <p>
+                    <strong>Con mucho cariño,<br />Tu Germán. ❤️</strong>
+                  </p>
+                </div>
+              </div>
+
+              <button onclick="mostrarInvitacion24()">Continuar ♡</button>
+            </div>
+
+            <div id="invitacion24" class="invitacion24 oculto">
+              <h2>Una invitación especial ❤️</h2>
+              <p>
+                Mi Any, ¿aceptarías que te invite a salir este 24 de diciembre?
+              </p>
+
+              <button onclick="aceptarInvitacion24()">Sí, acepto ❤️</button>
+
+              <button onclick="rechazarInvitacion24()">Esta vez no</button>
+            </div>
+
+            <div id="respuestaSi24" class="respuestaSi24 oculto">
+              <span class="decoracionFormulario24">🌷</span>
+
+              <h2>¡Entonces tenemos una cita! ❤️</h2>
+
+              <p>
+                Me alegra que hayas aceptado, mi Any. Ahora solo falta que
+                elijas algunos detallitos.
+              </p>
+
+              <div class="campo24">
+                <label for="horaSalida24">¿A qué hora te gustaría salir?</label>
+                <input type="time" id="horaSalida24" />
+              </div>
+
+              <div class="campo24">
+                <label>¿Qué te gustaría hacer?</label>
+
+                <label class="opcion24">
+                  <input
+                    type="radio"
+                    name="plan24"
+                    value="Sorpréndeme, tú organiza todo"
+                  />
+                  Sorpréndeme, tú organiza todo 🤭
+                </label>
+
+                <label class="opcion24">
+                  <input
+                    type="radio"
+                    name="plan24"
+                    value="Salir a caminar y conversar"
+                  />
+                  Salir a caminar y conversar 🌙
+                </label>
+
+                <label class="opcion24">
+                  <input
+                    type="radio"
+                    name="plan24"
+                    value="Ir a comer algo rico"
+                  />
+                  Ir a comer algo rico 🍓
+                </label>
+
+                <label class="opcion24">
+                  <input
+                    type="radio"
+                    name="plan24"
+                    value="Tengo una idea propia"
+                  />
+                  Tengo una idea propia 💗
+                </label>
+              </div>
+
+              <div class="campo24">
+                <label for="ideaPropia24">
+                  ¿Tienes alguna idea? Cuéntamela aquí (opcional).
+                </label>
+                <textarea
+                  id="ideaPropia24"
+                  rows="3"
+                  placeholder="Tengo una idea para nuestra salida..."
+                ></textarea>
+              </div>
+
+              <button onclick="enviarRespuesta24()">
+                Confirmar mi elección ❤️
+              </button>
+
+              <p id="mensajeFormulario24"></p>
+            </div>
+
+            <div id="respuestaNo24" class="respuestaNo24 oculto">
+              <h2>Gracias por leerme, mi niña ♡</h2>
+              <p>
+                Está bien, Any. No tienes que hacer algo que no deseas. Gracias
+                por tomarte el tiempo de leer esta carta. Te deseo cosas
+                bonitas, de corazón.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- AQUI ARRIBA PEGAR CODIGFO DE CADA DIA-->
+
+        <div class="adorno-inferior-ventana">✦ Con cariño ✦</div>
+      </div>
+    </div>
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+  </body>
+</html>
